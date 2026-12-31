@@ -1,9 +1,9 @@
 =======================================================
 noVNC INFO - DucThang x TrueHieu Edition
 =======================================================
-URL       : https://firmware-ongoing-customize-main.trycloudflare.com/vnc.html
+URL       : https://road-politics-till-calibration.trycloudflare.com/vnc.html
 Password  : hieudz
 Host      : trycloudflare
 Protocol  : noVNC over Cloudflared
-Created   : 2026-12-31 04:17:41
+Created   : 2026-12-31 12:50:30
 =======================================================
